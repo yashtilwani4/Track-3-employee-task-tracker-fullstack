@@ -1,0 +1,23 @@
+node_modules
+.env
+.env.local
+dist
+*.log
+.DS_Store
+
+# Backend
+backend/node_modules
+backend/.env
+backend/dist
+
+# Frontend
+frontend/node_modules
+frontend/.env
+frontend/dist
+
+# Database
+*.db
+*.db-journal
+
+# Docker
+docker-compose.override.yml
